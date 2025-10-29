@@ -1,3 +1,3 @@
-# AI Venture
+# VC
 
-Initial repository setup.
+Initial repository setup synced from local environment.
